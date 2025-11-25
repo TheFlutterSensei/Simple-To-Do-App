@@ -1,16 +1,40 @@
-# simple_todo
+# **Simple To-Do App**
 
-A new Flutter project.
+A beginner-friendly Flutter application that demonstrates how to build a basic task management interface.
+This project helps students understand list handling, user input, state updates, and clean UI structure — all foundational concepts for real Flutter development.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## **How to Download and Use**
 
-A few resources to get you started if this is your first Flutter project:
+### **1. Clone this repository**
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```bash
+git clone https://github.com/TheFlutterSensei/Simple-To-Do-App.git
+cd Simple-To-Do-App
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### **2. Install dependencies**
+
+```bash
+flutter pub get
+```
+
+### **3. Run the app**
+
+```bash
+flutter run
+```
+
+---
+
+## **Where to Learn?**
+
+### **Full Learning Path & Tutorials**
+
+[https://fluttersensei.com](https://fluttersensei.com)
+
+### **Complete Step-By-Step Class on Skillshare**
+
+[Skillshare Class](https://skl.sh/4hNnhlf)
+
