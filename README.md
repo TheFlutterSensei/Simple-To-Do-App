@@ -1,36 +1,19 @@
-# **Simple To-Do App**
+### Simple To-Do App
 
-A beginner-friendly Flutter application that demonstrates how to build a basic task management interface.
-This project helps students understand list handling, user input, state updates, and clean UI structure — all foundational concepts for real Flutter development.
+Build a Flutter to-do list app.
+Learn how to create, view, and manage tasks.
+Great practice for real productivity apps.
 
----
+Steps to use the app:
+1. Clone the repository
+2. Run ```flutter pub get```
+3. Run ```flutter run```
+4. Add, view, and manage tasks in the app
 
-## **How to Download and Use**
+### Build Your Flutter To-Do App
 
-### **1. Clone this repository**
+This mini class teaches lists, state, and user interaction.
+Create a real Flutter productivity app with ease.
+Perfect for beginners and app makers.
 
-```bash
-git clone https://github.com/TheFlutterSensei/Simple-To-Do-App.git
-cd Simple-To-Do-App
-```
-
-### **2. Install dependencies**
-
-```bash
-flutter pub get
-```
-
-### **3. Run the app**
-
-```bash
-flutter run
-```
-
----
-
-## **Where to Learn?**
-
-### **Full Learning Path & Tutorials**
-
-[https://fluttersensei.com](https://fluttersensei.com)
-
+https://courses.fluttersensei.com/l/flutter-to-do
